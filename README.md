@@ -63,7 +63,7 @@ HTML, CSS, dan JavaScript murni tanpa library, dan nyaman dipakai di HP.
 
 ## Coba sekarang
 
-**Online:** buka **[chr5tt.github.io/Lamp-Login](https://chr5tt.github.io/Lamp-Login/)**
+**Demo:** buka **[chr5tt.github.io/Lamp-Login](https://chr5tt.github.io/Lamp-Login/)**
 
 **Lokal:**
 
